@@ -1,5 +1,6 @@
 """Settings, read from environment variables (or a local .env file)."""
 
+import os
 from functools import lru_cache
 
 from pydantic import SecretStr
@@ -23,7 +24,8 @@ class Settings(BaseSettings):
     # Retrieval
     embedding_model: str = "BAAI/bge-small-en-v1.5"
     embedding_dim: int = 384
-    fastembed_cache: str = ".cache/fastembed"
+    # On Vercel only /tmp is writable: the model downloads there on a cold start and stays while the instance is warm.
+    fastembed_cache: str = "/tmp/fastembed" if os.environ.get("VERCEL") else ".cache/fastembed"
     top_k: int = 5
     semantic_candidates: int = 20
     # Keyword search only gets to vote with its strongest few matches: with more, sections that merely

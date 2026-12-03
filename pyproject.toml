@@ -3,6 +3,19 @@ name = "resume-rag"
 version = "0.1.0"
 description = "Retrieval-augmented Q&A about John Xiang Hao Chieng's career, for his portfolio site"
 requires-python = ">=3.12"
+# Kept identical to requirements.txt (Docker and CI use that); tests/test_packaging.py checks they match.
+dependencies = [
+    "anthropic==2.16.0",
+    "fastapi==0.165.0",
+    "fastembed==0.9.1",
+    "pgvector==0.5.1",
+    "psycopg[binary]==3.3.9",
+    "pydantic-settings",
+    "uvicorn==0.55.0",
+]
+
+[tool.vercel]
+entrypoint = "app.main:app"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

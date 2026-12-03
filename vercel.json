@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "app/main.py": {
+      "excludeFiles": "{tests/**,evals/**,kb/**,scripts/**,.github/**,Dockerfile,docker-compose.yml,PLAN.md,.cache/**,.pgdata/**}"
+    }
+  }
+}
