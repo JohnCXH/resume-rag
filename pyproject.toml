@@ -1,0 +1,17 @@
+[project]
+name = "resume-rag"
+version = "0.1.0"
+description = "Retrieval-augmented Q&A about John Xiang Hao Chieng's career, for his portfolio site"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
+markers = ["integration: needs Postgres with pgvector (TEST_DATABASE_URL, or pgserver locally)"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

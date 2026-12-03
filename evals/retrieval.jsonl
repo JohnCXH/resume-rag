@@ -1,0 +1,39 @@
+{"question": "Where does John work and what is his job title?", "expected": ["experience-avanade#role-overview", "profile#summary"]}
+{"question": "How many people use the AI assistant he built?", "expected": ["experience-avanade#enterprise-ai-assistant-and-multi-agent-architecture", "profile#summary"]}
+{"question": "How does the assistant decide which agent handles a request?", "expected": ["experience-avanade#enterprise-ai-assistant-and-multi-agent-architecture"]}
+{"question": "Can salespeople ask questions about their data in plain English?", "expected": ["experience-avanade#natural-language-to-sql"]}
+{"question": "How does he test prompt changes before they go live?", "expected": ["experience-avanade#llm-evaluation-in-ci-cd"]}
+{"question": "Has he used DeepEval?", "expected": ["experience-avanade#llm-evaluation-in-ci-cd", "skills#llm-evaluation-and-observability"]}
+{"question": "Tell me about a time a release went wrong", "expected": ["experience-avanade#handling-agent-hallucinations-found-in-uat"]}
+{"question": "How does he stop the model from making things up?", "expected": ["experience-avanade#handling-agent-hallucinations-found-in-uat", "projects/resume-rag#guardrails-and-testing"]}
+{"question": "How does he keep track of LLM costs?", "expected": ["experience-avanade#monitoring-cost-and-agent-runs"]}
+{"question": "Has he built MCP servers?", "expected": ["experience-avanade#mcp-servers-and-security"]}
+{"question": "How were the APIs secured?", "expected": ["experience-avanade#mcp-servers-and-security", "experience-avanade#backend-streaming-and-storage"]}
+{"question": "Does he have experience with Redis?", "expected": ["experience-avanade#backend-streaming-and-storage", "skills#backend-apis-and-data"]}
+{"question": "Has he worked with Google Maps APIs?", "expected": ["experience-avanade#route-planning-with-google-maps-platform", "skills#mapping-apis"]}
+{"question": "What did he build for field sales route planning?", "expected": ["experience-avanade#route-planning-with-google-maps-platform"]}
+{"question": "Has he done any speech recognition work?", "expected": ["experience-avanade#speech-to-text-pipelines", "skills#machine-learning-vision-and-speech"]}
+{"question": "Does he know Angular?", "expected": ["experience-avanade#full-stack-enterprise-applications", "skills#front-end"]}
+{"question": "What programming languages does he use?", "expected": ["skills#programming-languages", "profile#summary"]}
+{"question": "Which cloud platform does he deploy to?", "expected": ["experience-avanade#deployment-and-operations", "skills#cloud-devops-and-infrastructure"]}
+{"question": "Does he know Docker?", "expected": ["skills#cloud-devops-and-infrastructure"]}
+{"question": "Where did he study and what grade did he get?", "expected": ["education#university-of-nottingham"]}
+{"question": "Does he have any Azure certifications?", "expected": ["education#certifications"]}
+{"question": "What was his final year project about?", "expected": ["projects/final-year-project#overview", "projects/final-year-project#method-and-results"]}
+{"question": "What accuracy did his seed classification model reach?", "expected": ["projects/final-year-project#method-and-results"]}
+{"question": "Has he fine-tuned a model?", "expected": ["projects/final-year-project#method-and-results", "skills#machine-learning-vision-and-speech"]}
+{"question": "What side projects is he working on?", "expected": ["projects/edge-ocr#overview", "projects/video-localization#overview", "projects/resume-rag#what-it-is"]}
+{"question": "Tell me about the video dubbing project", "expected": ["projects/video-localization#overview", "projects/video-localization#how-the-pipeline-works"]}
+{"question": "Has he done OCR on mobile devices?", "expected": ["projects/edge-ocr#overview", "projects/edge-ocr#approach"]}
+{"question": "How does this chatbot work?", "expected": ["projects/resume-rag#how-it-works", "projects/resume-rag#what-it-is"]}
+{"question": "Is he open to remote work?", "expected": ["faq#is-john-open-to-remote-work-or-relocation"]}
+{"question": "Could he overlap with a team in California?", "expected": ["faq#can-john-work-us-hours-or-overlap-with-other-time-zones"]}
+{"question": "What's his notice period?", "expected": ["faq#when-could-john-start"]}
+{"question": "Would he need a work visa?", "expected": ["faq#does-john-need-visa-sponsorship"]}
+{"question": "Is he available for contract work?", "expected": ["faq#does-john-take-freelance-or-contract-work"]}
+{"question": "What kind of job is he looking for?", "expected": ["faq#what-roles-is-john-looking-for"]}
+{"question": "Which time zone is he in?", "expected": ["profile#location-and-time-zone", "faq#can-john-work-us-hours-or-overlap-with-other-time-zones"]}
+{"question": "How can I get in touch with him?", "expected": ["profile#how-to-contact-john"]}
+{"question": "Does he have Python backend experience besides .NET?", "expected": ["faq#what-is-john-s-backend-experience-outside-net"]}
+{"question": "How many years of experience does he have?", "expected": ["faq#how-many-years-of-professional-experience-does-john-have", "experience-avanade#role-overview"]}
+{"question": "Is he a senior engineer?", "expected": ["faq#how-many-years-of-professional-experience-does-john-have", "experience-avanade#role-overview"]}

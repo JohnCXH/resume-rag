@@ -1,0 +1,7 @@
+anthropic==2.16.0
+fastapi==0.165.0
+fastembed==0.9.1
+pgvector==0.5.1
+psycopg[binary]==3.3.9
+pydantic-settings
+uvicorn==0.55.0
