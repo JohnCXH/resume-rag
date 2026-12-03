@@ -53,8 +53,13 @@ def sse(event: str, data: object) -> str:
 
 
 def client_ip(request: Request) -> str:
-    # Vercel and most proxies put the real client address in these headers.
-    forwarded = request.headers.get("x-real-ip") or request.headers.get("x-forwarded-for", "")
+    # The domain is proxied by Cloudflare, so Vercel sees Cloudflare's address; Cloudflare passes the visitor's
+    # in cf-connecting-ip. Without Cloudflare, Vercel and most proxies use x-real-ip / x-forwarded-for.
+    forwarded = (
+        request.headers.get("cf-connecting-ip")
+        or request.headers.get("x-real-ip")
+        or request.headers.get("x-forwarded-for", "")
+    )
     ip = forwarded.split(",")[0].strip()
     return ip or (request.client.host if request.client else "unknown")
 
@@ -97,6 +102,7 @@ def chat(
             )
         sources = backend.retrieve(retrieval_query(req.question, req.history))
     except Exception:
+        logger.exception("rate limit or retrieval failed")
         backend.close()
         raise
     record.retrieved_ids = [s.id for s in sources]

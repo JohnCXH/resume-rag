@@ -114,3 +114,11 @@ def test_cors_allows_only_the_portfolio(setup):
     assert ok.headers.get("access-control-allow-origin") == "https://johncxh.xyz"
     bad = preflight("https://evil.example")
     assert "access-control-allow-origin" not in bad.headers
+
+
+def test_visitors_behind_cloudflare_are_told_apart(setup):
+    client, backend, _ = setup
+    for visitor in ("198.51.100.1", "198.51.100.2"):
+        client.post("/api/chat", json={"question": "hi"},
+                    headers={"cf-connecting-ip": visitor, "x-forwarded-for": "172.67.1.1"})
+    assert backend.logged[0].client_hash != backend.logged[1].client_hash
