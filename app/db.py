@@ -53,7 +53,9 @@ DROP = "drop table if exists chunks, rate_limits, requests;"
 
 
 def connect(url: str) -> psycopg.Connection:
-    conn = psycopg.connect(url, autocommit=True)
+    # prepare_threshold=None: no server-side prepared statements, which a transaction-mode pooler
+    # (Neon's pooled DATABASE_URL uses PgBouncer) can't reliably keep on one backend.
+    conn = psycopg.connect(url, autocommit=True, prepare_threshold=None)
     register_vector(conn)
     return conn
 
